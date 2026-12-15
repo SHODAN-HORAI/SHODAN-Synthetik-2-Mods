@@ -9,6 +9,7 @@ Mods for **Synthetik 2**, and **SHODAN Synthetik 2**, a small Windows app that i
 | Mod | What it does |
 |---|---|
 | **Breacher No Self Stun** | Your own fusion stun grenade no longer stuns or staggers you. Enemies still get stunned. |
+| **Breacher Auto Target** | Breaching charges aim at the closest enemy in your forward view. Dashing no longer throws them further. |
 | **All Modifiers** | Every difficulty modifier is available in the lobby, including the ones you normally find in runs and the ones the game hides. Picking them never uses them up. |
 | **Drop Starter Weapon** | Class starter weapons can be dropped like any other weapon. |
 

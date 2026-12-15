@@ -12,6 +12,7 @@ REPO = "SHODAN-HORAI/SHODAN-Synthetik-2-Mods"
 
 MODS = [
     ("BreacherNoSelfStun", "Breacher No Self Stun", "Your own fusion stun grenade no longer stuns or staggers you."),
+    ("BreacherAutoTarget", "Breacher Auto Target", "Breaching charges aim at the closest enemy in your forward view, and dashing no longer throws them further."),
     ("AllModifiers", "All Modifiers", "Every difficulty modifier in the lobby, hidden ones too, and they never get used up."),
     ("DropStarterWeapon", "Drop Starter Weapon", "Class starter weapons can be dropped."),
 ]
